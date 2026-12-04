@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# raw per-sensor exports and generated figures (not committed)
+daily_*.csv
+ips_*.json
+exhibit*.png

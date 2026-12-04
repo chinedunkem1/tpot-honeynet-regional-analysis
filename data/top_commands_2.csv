@@ -1,0 +1,52 @@
+﻿"Top 50 values of input.keyword","Count of records"
+"ls /home; /bin/busybox BOTNET",711
+"/bin/busybox BOTNET",672
+"config terminal",398
+sh,242
+system,242
+"system ",242
+enable,235
+"enable ",235
+shell,222
+"shell ",222
+linuxshell,220
+"linuxshell ",220
+start,199
+"start ",199
+su,198
+"uname -s -v -n -r -m",125
+"(blank)",61
+"uname -a",59
+"& kES [ M",43
+"&k`g&k|zpkfq)ES[M",43
+"g & k | zpkfq",43
+"zpkfq ",43
+"echo SHELL_TEST",32
+"/bin/busybox TEST",29
+"rm -rf /data/local/tmp/*",27
+"( [ -f /proc/version ]",25
+"/bin/uname -s -v -n -m 2 > /dev/null",25
+"/usr/bin/uname -s -v -n -m 2 > /dev/null",25
+"[ -f /etc/os-release ]",25
+"[ -f /proc/version ]",25
+"busybox uname -s -v -n -m",25
+"busybox uname -s -v -n -m 2 > /dev/null",25
+"head -1 /proc/version | cut -d -f1",25
+"uname -s -v -n -m 2 > /dev/null",25
+PING,22
+"PING ",22
+"/bin/./uname -s -v -n -r -m",20
+"/ip cloud print",20
+"-----END OPENSSH PRIVATE KEY----- > key.ppk; echo StrictHostKeyChecking no",18
+"-----END OPENSSH PRIVATE KEY-----' > key.ppk; echo 'StrictHostKeyChecking no",18
+"0QAAAAtzc2gtZWQyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxg",18
+"0QAAAAtzc2gtZWQyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxg ",18
+"AAAEAr1wl+3JHkjA3ZtPtjd8bAtLVFo13eZ12Aw2QnFXC/ie94S34m0hVkYFUhtWQe92S9",18
+"AAAEAr1wl+3JHkjA3ZtPtjd8bAtLVFo13eZ12Aw2QnFXC/ie94S34m0hVkYFUhtWQe92S9 ",18
+"Cp0yJp+7n8gw696Uf/LGAAAACGRsckBzZnRwAQIDBAU=",18
+"QyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxgAAAJAt8FDRLfBQ",18
+"QyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxgAAAJAt8FDRLfBQ ",18
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW,18
+"b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW ",18
+bash,18
+Other,"1,028"

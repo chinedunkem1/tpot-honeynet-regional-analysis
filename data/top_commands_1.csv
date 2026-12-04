@@ -1,0 +1,52 @@
+﻿"Top 50 values of input.keyword","Count of records"
+sh,978
+system,978
+"system ",978
+"ls /home; /bin/busybox BOTNET",703
+"config terminal",514
+"/bin/busybox BOTNET",496
+enable,292
+"enable ",292
+shell,280
+"shell ",280
+linuxshell,277
+"linuxshell ",277
+start,257
+"start ",257
+su,257
+"& kES [ M",76
+"&k`g&k|zpkfq)ES[M",76
+"g & k | zpkfq",76
+"zpkfq ",76
+"uname -s -v -n -r -m",75
+za,67
+"za ",67
+zalee,67
+"zalee ",67
+"(blank)",56
+"rm -rf /data/local/tmp/*",42
+"echo SHELL_TEST",33
+"/bin/busybox TEST",32
+"uname -a",31
+"/bin/./uname -s -v -n -r -m",30
+"/ip cloud print",24
+"chmod 0755 /data/local/tmp/nohup",24
+"-----END OPENSSH PRIVATE KEY----- > key.ppk; echo StrictHostKeyChecking no",20
+"-----END OPENSSH PRIVATE KEY-----' > key.ppk; echo 'StrictHostKeyChecking no",20
+"0QAAAAtzc2gtZWQyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxg",20
+"0QAAAAtzc2gtZWQyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxg ",20
+"AAAEAr1wl+3JHkjA3ZtPtjd8bAtLVFo13eZ12Aw2QnFXC/ie94S34m0hVkYFUhtWQe92S9",20
+"AAAEAr1wl+3JHkjA3ZtPtjd8bAtLVFo13eZ12Aw2QnFXC/ie94S34m0hVkYFUhtWQe92S9 ",20
+"Cp0yJp+7n8gw696Uf/LGAAAACGRsckBzZnRwAQIDBAU=",20
+"QyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxgAAAJAt8FDRLfBQ",20
+"QyNTUxOQAAACDveEt+JtIVZGBVIbVkHvdkvQqdMiafu5/IMOvelH/yxgAAAJAt8FDRLfBQ ",20
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW,20
+"b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW ",20
+bash,20
+"cat /etc/passwd",20
+"cd /tmp || cd /var/tmp || cd /dev/shm; echo '-----BEGIN OPENSSH PRIVATE KEY-----",20
+"echo -e ""\x61\x75\x74\x68\x5F\x6F\x6B\x0A""",20
+id,20
+"am start -n com.ufo.miner/com.example.test.MainActivity",19
+"pm install /data/local/tmp/ufo.apk",19
+Other,"1,075"
